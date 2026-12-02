@@ -11,6 +11,7 @@ Class {
 ManifestTelemetry class >> mustOnlyDependOn [
 	^ {
 		'Announcements-Core'.
+		'Beacon-Loggers'.
 		'Beacon-Core'.
 		'Collections-Sequenceable'.
 		'Collections-Stack'.
