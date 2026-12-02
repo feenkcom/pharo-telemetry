@@ -10,7 +10,7 @@ BaselineOfTelemetry >> baseline: spec [
 	spec for: #'common' do: [
 		spec
 			baseline: 'BeaconCore' with: [
-				spec repository: 'github://feenkcom/pharo-beacon:v0.5.128/src' ].
+				spec repository: 'github://feenkcom/beacon-st:v0.5.129/src' ].
 
 		spec package: 'Telemetry' with: [
 			spec requires: #(#BeaconCore) ].
